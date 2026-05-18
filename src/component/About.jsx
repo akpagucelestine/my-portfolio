@@ -57,9 +57,9 @@ export default function About() {
                 <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
 
                     {/* LEFT IMAGE */}
-                    <div className="relative max-w-md w-full mx-auto .">
+                    <div className="relative max-w-md w-full mx-auto">
 
-                        <div className="rounded-[30px] border border-yellow-500 p-1 shadow-[0_0_40px_rgba(234,179,8,0.15)]">
+                        <div className="rounded-[30px] border border-yellow-500/70 p-1 shadow-[0_0_40px_rgba(234,179,8,0.15)]">
                             <img
                                 src="/mypicture.jpeg"
                                 alt=""
@@ -72,14 +72,14 @@ export default function About() {
                             <h3 className="text-lg font-semibold">
                                 A.C. Azoshubel
                             </h3>
-                            <p className="text-xs text-yellow-200 tracking-widest">
+                            <p className="text-xs text-yellow-500/70 tracking-widest">
                                 DEVELOPER x SOCIOLOGIST
                             </p>
                         </div>
 
                         {/* Floating Badge */}
                         <div className="absolute -top-6 -right-6 bg-[#0f1b2e] border border-yellow-200 w-20 h-20 rounded-full flex flex-col items-center justify-center shadow-lg">
-                            <span className="text-yellow-400 font-bold text-lg">50+</span>
+                            <span className="text-yellow-500/70 font-bold text-lg">50+</span>
                             <span className="text-[10px]">PROJECTS</span>
                         </div>
 
@@ -88,13 +88,13 @@ export default function About() {
                     {/* RIGHT CONTENT */}
                     <div className="animate-zoom-in">
 
-                        <p className="text-yellow-200 tracking-[0.3em] text-sm mb-3">
+                        <p className="text-yellow-500/70 tracking-[0.3em] text-sm mb-3">
                             ABOUT ME
                         </p>
 
                         <h2 className="text-4xl md:text-5xl w-100% font-serif mb-6 leading-tight">
                             Two disciplines.{" "}
-                            <span className="text-yellow-200">One vision.</span>
+                            <span className="text-yellow-500/70">One vision.</span>
                         </h2>
 
                         <p className="text-gray-700 dark:text-gray-300 mb-4 leading-relaxed">
@@ -111,18 +111,18 @@ export default function About() {
                         {/* CARDS */}
                         <div className="grid md:grid-cols-2 gap-6 mb-8">
 
-                            <div className="group border border-gray-700 rounded-2xl p-6 transition-all duration-300 hover:border-yellow-500 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(234,179,8,0.1)]">
-                                <h3 className="font-semibold mb-2 group-hover:text-yellow-400 transition">
-                                    <LiaLaptopCodeSolid className='text-yellow-200 text-[35px] font-bold' /> Web Developer
+                            <div className="group border border-gray-700 rounded-2xl p-6 transition-all duration-300 hover:border-yellow-500/70 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(234,179,8,0.1)]">
+                                <h3 className="font-semibold mb-2 group-hover:text-yellow-500/70 transition">
+                                    <LiaLaptopCodeSolid className='text-yellow-500/70 text-[35px] font-bold' /> Web Developer
                                 </h3>
                                 <p className="text-gray-600 dark:text-gray-400 text-sm">
                                     Building fast, modern, accessible web apps end-to-end.
                                 </p>
                             </div>
 
-                            <div className="group border border-gray-700 rounded-2xl p-6 transition-all duration-300 hover:border-yellow-500 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(234,179,8,0.1)]">
-                                <h3 className="font-semibold mb-2 group-hover:text-yellow-400 transition">
-                                    <IoIosPeople className='text-yellow-200 text-[35px] font-bold' /> Sociologist
+                            <div className="group border border-gray-700 rounded-2xl p-6 transition-all duration-300 hover:border-yellow-500/70 hover:-translate-y-2 hover:shadow-[0_10px_30px_rgba(234,179,8,0.1)]">
+                                <h3 className="font-semibold mb-2 group-hover:text-yellow-500/70 transition">
+                                    <IoIosPeople className='text-yellow-500/70 text-[35px] font-bold' /> Sociologist
                                 </h3>
                                 <p className="text-gray-600 dark:text-gray-400 text-sm">
                                     Researching society, behavior, culture and policy.
@@ -134,9 +134,9 @@ export default function About() {
                         {/* DOWNLOAD */}
                         <a
                             href="#"
-                            className="text-yellow-200 font-medium flex items-center gap-2 hover:gap-3 transition-all"
+                            className="text-yellow-500/70 font-medium flex items-center gap-2 hover:gap-3 transition-all"
                         >
-                            Download CV <HiArrowDownTray className='text-yellow-200 font-bolder text-[20px]' />
+                            Download CV <HiArrowDownTray className='text-yellow-500/70 font-bolder text-[20px]' />
                         </a>
 
                     </div>

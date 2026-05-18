@@ -75,13 +75,13 @@ export default function Projects() {
                     {/* TOP */}
                     <div className="text-center mb-16">
 
-                        <p className="text-yellow-200 tracking-[0.3em] text-sm mb-4">
+                        <p className="text-yellow-500/70 tracking-[0.3em] text-sm mb-4">
                             SELECTED WORK
                         </p>
 
                         <h2 className="text-5xl md:text-6xl font-serif">
                             Featured{" "}
-                            <span className="text-yellow-200">
+                            <span className="text-yellow-500/70">
                                 Projects
                             </span>
                         </h2>
@@ -111,11 +111,11 @@ export default function Projects() {
                                 {/* CONTENT */}
                                 <div className="p-6">
 
-                                    <p className="text-yellow-200 text-xs tracking-[0.25em] mb-3">
+                                    <p className="text-yellow-500/70 text-xs tracking-[0.25em] mb-3">
                                         {project.category}
                                     </p>
 
-                                    <h3 className="text-3xl font-serif mb-3 group-hover:text-yellow-300 transition duration-300">
+                                    <h3 className="text-3xl font-serif mb-3 group-hover:text-yellow-500/70 transition duration-300">
                                         {project.title}
                                     </h3>
 

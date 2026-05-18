@@ -1,17 +1,16 @@
-/** @type {import('tailwindcss').Config} */
+// /** @type {import('tailwindcss').Config} */
+// module.exports = {
+//   darkMode: "class",
 
-export default {
+//   content: [
+//     "./app/**/*.{js,ts,jsx,tsx,mdx}",
+//     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+//     "./components/**/*.{js,ts,jsx,tsx,mdx}",
+//   ],
 
-    darkMode: "class",
+//   theme: {
+//     extend: {},
+//   },
 
-    content: [
-        "./index.html",
-        "./src/**/*.{js,ts,jsx,tsx}",
-    ],
-
-    theme: {
-        extend: {},
-    },
-
-    plugins: [],
-};
+//   plugins: [],
+// };

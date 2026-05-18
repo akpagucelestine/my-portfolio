@@ -48,7 +48,7 @@ export default function Footer() {
 
     return (
         <>
-            <footer className="bg-white dark:bg-[#0b1220] text-black dark:text-white border-t border-yellow-500/10 transition-all duration-500">
+            <footer className="bg-white dark:bg-[#0b1220] text-black dark:text-white border-t border-yellow-500/70 transition-all duration-500">
 
                 <div className="max-w-7xl mx-auto px-6 py-20">
 
@@ -63,12 +63,12 @@ export default function Footer() {
                                 <img
                                     src="/logoImage.jpeg"
                                     alt="logo"
-                                    className="w-16 h-16 rounded-full border border-yellow-200 object-cover"
+                                    className="w-16 h-16 rounded-full border border-yellow-500/70 object-cover"
                                 />
 
                                 <h2 className="text-4xl font-serif">
                                     A.C.{" "}
-                                    <span className="text-yellow-200">
+                                    <span className="text-yellow-500/70">
                                         Azoshubel
                                     </span>
                                 </h2>
@@ -149,7 +149,7 @@ export default function Footer() {
                 </div>
 
                 {/* BOTTOM */}
-                <div className="border-t border-yellow-500/10 py-8 text-center">
+                <div className="border-t border-yellow-500/70 py-8 text-center">
 
                     <p className="text-gray-300 text-lg flex items-center justify-center gap-2 flex-wrap">
 

@@ -4,6 +4,7 @@ import React, { useEffect, useRef, useState } from 'react'
 import { IoSunny } from "react-icons/io5";
 import { FaMoon } from "react-icons/fa6";
 
+
 const sections = ["home", "about", "skills", "services", "projects", "showreel", "contact"];
 
 export default function Navbar() {
@@ -54,7 +55,7 @@ export default function Navbar() {
     // Theme toggle
     const toggleTheme = () => {
         document.documentElement.classList.toggle("dark");
-        setDark(!dark);
+        setDark(document.documentElement.classList.contains("dark"));
     };
 
 
@@ -74,7 +75,7 @@ export default function Navbar() {
                             />
                         </div>
                         <h1 className='text-black dark:text-white text-xl font-semibold tracking-wide transition-all duration-500'>
-                            <span className='text-yellow-200'>A.C.</span>Azoshubel
+                            <span className='text-yellow-500/70'>A.C.</span>Azoshubel
                         </h1>
                     </div>
 
@@ -114,7 +115,7 @@ export default function Navbar() {
                         {/* Theme Toggle */}
                         <button
                             onClick={toggleTheme}
-                            className="w-10 h-10 rounded-full border border-accent flex items-center justify-center text-yellow-200 text-lg"
+                            className="w-10 h-10 rounded-full border border-accent flex items-center justify-center text-yellow-500/70 text-lg"
                         >
                             {dark ? <IoSunny /> : <FaMoon />}
                         </button>
@@ -122,7 +123,7 @@ export default function Navbar() {
                         {/* Hamburger */}
                         <button
                             onClick={() => setMenuOpen(!menuOpen)}
-                            className="md:hidden text-black dark:text-white text-2xl border rounded-full px-2 py-1 border-yellow-200 transition-all duration-500"
+                            className="md:hidden text-black dark:text-white text-2xl border rounded-full px-2 py-1 border-yellow-500/70 transition-all duration-500"
                         >
                             {menuOpen ? "✕" : "☰"}
                         </button>

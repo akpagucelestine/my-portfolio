@@ -58,13 +58,13 @@ export default function Services() {
                     {/* TOP */}
                     <div className="text-center mb-20">
 
-                        <p className="text-yellow-200 tracking-[0.3em] text-sm mb-4">
+                        <p className="text-yellow-500/70 tracking-[0.3em] text-sm mb-4">
                             WHAT I DO
                         </p>
 
                         <h2 className="text-5xl md:text-6xl font-serif leading-tight">
                             Services I{" "}
-                            <span className="text-yellow-200">
+                            <span className="text-yellow-500/70">
                                 Offer
                             </span>
                         </h2>
@@ -85,7 +85,7 @@ export default function Services() {
                                 </div>
 
                                 {/* TITLE */}
-                                <h3 className="text-2xl font-serif mb-3 group-hover:text-yellow-200 transition duration-300">
+                                <h3 className="text-2xl font-serif mb-3 group-hover:text-yellow-500/70 transition duration-300">
                                     {service.title}
                                 </h3>
 

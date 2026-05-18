@@ -52,13 +52,13 @@ export default function Skills() {
 
           {/* TOP TITLE */}
           <div className="text-center mb-16">
-            <p className="text-yellow-200 tracking-[0.3em] text-sm mb-4">
+            <p className="text-yellow-500/70 tracking-[0.3em] text-sm mb-4">
               MY TOOLBOX
             </p>
 
             <h2 className="text-5xl md:text-6xl font-serif leading-tight">
               Skills &{" "}
-              <span className="text-yellow-200">
+              <span className="text-yellow-500/70">
                 Expertise
               </span>
             </h2>
@@ -72,7 +72,7 @@ export default function Skills() {
 
               {/* Header */}
               <div className="flex items-center gap-4 mb-8">
-                <div className="w-16 h-16 rounded-2xl bg-yellow-200 flex items-center justify-center text-3xl text-black">
+                <div className="w-16 h-16 rounded-2xl bg-yellow-500/70 flex items-center justify-center text-3xl text-black">
                   <FaCode />
                 </div>
 
@@ -105,7 +105,7 @@ export default function Skills() {
 
               {/* Header */}
               <div className="flex items-center gap-4 mb-8">
-                <div className="w-16 h-16 rounded-2xl bg-yellow-200 flex items-center justify-center text-3xl text-black">
+                <div className="w-16 h-16 rounded-2xl bg-yellow-500/70 flex items-center justify-center text-3xl text-black">
                   <IoIosPeople />
                 </div>
 
@@ -141,7 +141,7 @@ export default function Skills() {
                 </div>
 
                 <div className="w-full h-3 bg-gray-300 dark:bg-gray-800 transition-all duration-500 rounded-full overflow-hidden">
-                  <div className="h-full w-[95%] bg-yellow-200 rounded-full"></div>
+                  <div className="h-full w-[95%] bg-yellow-500/70 rounded-full"></div>
                 </div>
               </div>
 
@@ -152,7 +152,7 @@ export default function Skills() {
                 </div>
 
                 <div className="w-full h-3 bg-gray-300 dark:bg-gray-800 transition-all duration-500 rounded-full overflow-hidden">
-                  <div className="h-full w-[88%] bg-yellow-200 rounded-full"></div>
+                  <div className="h-full w-[88%] bg-yellow-500/70 rounded-full"></div>
                 </div>
               </div>
             </div>
@@ -167,7 +167,7 @@ export default function Skills() {
                 </div>
 
                 <div className="w-full h-3 bg-gray-300 dark:bg-gray-800 transition-all duration-500 rounded-full overflow-hidden">
-                  <div className="h-full w-[92%] bg-yellow-200 rounded-full"></div>
+                  <div className="h-full w-[92%] bg-yellow-500/70 rounded-full"></div>
                 </div>
               </div>
 
@@ -177,8 +177,8 @@ export default function Skills() {
                   <span>40%</span>
                 </div>
 
-                <div className="w-full h-3bg-gray-300 dark:bg-gray-800 transition-all duration-500 rounded-full overflow-hidden">
-                  <div className="h-full w-[80%] bg-yellow-200 rounded-full"></div>
+                <div className="w-full h-3 bg-gray-300 dark:bg-gray-800 transition-all duration-500 rounded-full overflow-hidden">
+                  <div className="h-full w-[80%] bg-yellow-500/70 rounded-full"></div>
                 </div>
               </div>
 
