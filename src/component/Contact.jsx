@@ -4,8 +4,56 @@ import { CiMail } from "react-icons/ci";
 import { FaPhone } from "react-icons/fa6";
 import { CiLocationOn } from "react-icons/ci";
 import { IoIosSend } from "react-icons/io";
+import { useForm } from "react-hook-form";
+
+
 
 export default function Contact() {
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors, isSubmitting },
+  } = useForm();
+
+  // SUBMIT FUNCTION
+  const onSubmit = async (data) => {
+
+    try {
+
+      const response = await fetch("/api/contact", {
+        method: "POST",
+
+        headers: {
+          "Content-Type": "application/json",
+        },
+
+        body: JSON.stringify(data),
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+
+        reset();
+
+        window.location.reload();
+
+      } else {
+
+        console.log(result);
+
+        alert(result.error || "Something went wrong");
+      }
+
+    } catch (error) {
+
+      console.log(error);
+
+      alert("Failed to send message");
+    }
+  };
+
   return (
     <>
       <section
@@ -40,7 +88,7 @@ export default function Contact() {
               <div className="space-y-6">
 
                 <div className="flex items-center gap-4 text-lg">
-                  <CiMail 
+                  <CiMail
                     className="text-yellow-500/70"
                     size={22}
                   />
@@ -51,7 +99,7 @@ export default function Contact() {
                 </div>
 
                 <div className="flex items-center gap-4 text-lg">
-                  <FaPhone 
+                  <FaPhone
                     className="text-yellow-500/70"
                     size={22}
                   />
@@ -62,7 +110,7 @@ export default function Contact() {
                 </div>
 
                 <div className="flex items-center gap-4 text-lg">
-                  <CiLocationOn 
+                  <CiLocationOn
                     className="text-yellow-500/70"
                     size={22}
                   />
@@ -76,57 +124,66 @@ export default function Contact() {
 
             {/* RIGHT SIDE */}
             <form
-              action="https://formsubmit.co/akpagucelestine@gmail.com"
-              method="POST"
+              onSubmit={handleSubmit(onSubmit)}
               className="space-y-6"
             >
 
-              {/* Disable captcha */}
-              <input
-                type="hidden"
-                name="_captcha"
-                value="false"
-              />
-
-              {/* Optional success page */}
-              <input
-                type="hidden"
-                name="_next"
-                value="http://localhost:3000/"
-              />
-
               <input
                 type="text"
-                name="name"
                 placeholder="Your name"
-                required
                 className="contact-input"
+
+                {...register("name", {
+                  required: "Name is required",
+                })}
               />
+
+              {errors.name && (
+                <p className="text-red-500 text-sm">
+                  {errors.name.message}
+                </p>
+              )}
 
               <input
                 type="email"
-                name="email"
                 placeholder="Your email"
-                required
                 className="contact-input"
+
+                {...register("email", {
+                  required: "Email is required",
+                })}
               />
 
+              {errors.email && (
+                <p className="text-red-500 text-sm">
+                  {errors.email.message}
+                </p>
+              )}
+
               <textarea
-                name="message"
-                placeholder="Tell me about your project..."
                 rows="6"
-                required
+                placeholder="Tell me about your project..."
                 className="contact-input resize-none"
-              ></textarea>
+
+                {...register("message", {
+                  required: "Message is required",
+                })}
+              />
+
+              {errors.message && (
+                <p className="text-red-500 text-sm">
+                  {errors.message.message}
+                </p>
+              )}
 
               <button
                 type="submit"
+                disabled={isSubmitting}
                 className="contact-button"
               >
-                Send Message
-
-                <IoIosSend size={20} />
+                {isSubmitting ? "Sending..." : "Send Message"}
               </button>
+
             </form>
           </div>
         </div>
